@@ -46,10 +46,10 @@ export default async function LocaleLayout({ children, params }: Props) {
     <html lang={lang} dir={dir} className={`${archivo.variable} ${nastaliq.variable}`}>
       <body className="font-sans antialiased">
         <a href="#main" className="btn fixed start-4 top-3 z-50 -translate-y-24 focus:translate-y-0">{m.nav.skip}</a>
+        <LanguageHint locale={locale} hints={hints} />
         <Header locale={locale} t={m.nav} />
         <main id="main">{children}</main>
         <Footer locale={locale} t={m} />
-        <LanguageHint locale={locale} hints={hints} />
       </body>
     </html>
   );

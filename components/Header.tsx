@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { type Locale, localeInfo, locales } from "@/lib/locales";
 
-type T = Record<"expertise" | "work" | "approach" | "about" | "talk" | "menu" | "close" | "region" | "home", string>;
-const sections = ["expertise", "work", "approach", "about"] as const;
+type T = Record<"expertise" | "work" | "pricing" | "approach" | "about" | "talk" | "menu" | "close" | "region" | "home", string>;
+const sections = ["expertise", "work", "pricing", "approach", "about"] as const;
 
 export function Header({ locale, t }: { locale: Locale; t: T }) {
   const [region, setRegion] = useState(false);

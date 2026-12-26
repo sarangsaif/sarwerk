@@ -41,12 +41,12 @@ export function Hero({ t, rtl }: { t: T; rtl: boolean }) {
       <div className="wrap relative flex min-h-[calc(100svh-4rem)] flex-col justify-between pb-8 pt-4 md:pb-10">
         <h1 className="t-hero contents">
           <motion.span className="relative block" style={{ x: line1 }}>{t.line1} </motion.span>
-          <motion.span className="relative order-2 block self-end text-end whitespace-nowrap max-md:mt-[76vw] md:mt-auto md:pt-[20vw]" style={{ x: line2 }}>{t.line2}</motion.span>
+          <motion.span className="relative order-2 block self-end text-end whitespace-nowrap max-md:mt-[68vw] md:mt-auto md:pt-[20vw]" style={{ x: line2 }}>{t.line2}</motion.span>
         </h1>
 
         <motion.div
           role="img" aria-label={t.alt} title={t.drag}
-          className="absolute left-1/2 top-[31%] z-10 w-[max(102vw,56rem)] cursor-grab touch-pan-y select-none active:cursor-grabbing md:top-[41%]"
+          className="absolute left-1/2 top-[30%] z-10 w-[max(102vw,56rem)] cursor-grab touch-pan-y select-none active:cursor-grabbing md:top-[41%]"
           style={{ x: "-50%", y: "-50%" }}
           onPan={(_, i) => pull.set(Math.min(14, Math.abs(i.offset.x) / 26))}
           onPanEnd={release}
@@ -64,7 +64,7 @@ export function Hero({ t, rtl }: { t: T; rtl: boolean }) {
           <p className="t-lead md:col-span-6">{t.lead}</p>
           <div className="flex flex-wrap gap-3 md:col-span-6 md:justify-end">
             <a href="#contact" className="btn">{t.primary}</a>
-            <a href="#expertise" className="btn btn-line">{t.secondary}</a>
+            <a href="#pricing" className="btn btn-line">{t.secondary}</a>
           </div>
         </div>
       </div>

@@ -1,35 +1,303 @@
 {
- "meta":{"title":"SARWERK, studio di ingegneria del software","description":"SARWERK progetta e sviluppa piattaforme web, app e software gestionali per aziende in Svizzera, in Europa e oltre."},
- "nav":{"expertise":"Competenze","work":"Progetti","approach":"Metodo","about":"Chi siamo","talk":"Parliamone","menu":"Menu","close":"Chiudi","region":"Regione e lingua","skip":"Vai al contenuto","home":"SARWERK, pagina iniziale"},
- "hero":{"line1":"Software","line2":"che regge","lead":"Progettiamo e sviluppiamo prodotti digitali per aziende in Svizzera, in Europa e oltre. Costruiti in più di un Paese, consegnati come un pezzo unico.","primary":"Parliamo del progetto","secondary":"Vedi le competenze","alt":"Due travi d'acciaio smaltato scorrono l'una verso l'altra e si bloccano in un incastro preciso","drag":"Separa l'incastro"},
- "expertise":{"title":"Otto modi di unire un'azienda e il suo software","intro":"Ogni incastro sostiene un carico diverso. Scegline uno per vedere a cosa serve.","get":"Che cosa ricevi","items":{
-  "software":{"name":"Software su misura","text":"Quando un foglio di calcolo è diventato il sistema più importante dell'azienda, serve qualcosa che regga davvero quel peso. Osserviamo come si lavora e costruiamo il software attorno.","get":"Un sistema in funzione, il codice sorgente e una documentazione leggibile da altri sviluppatori"},
-  "web":{"name":"Siti e applicazioni web","text":"Siti veloci e chiari, che il tuo team può aggiornare da solo. Ricerca, accessibilità e più lingue sono previste fin dal primo progetto.","get":"Un sito online, un editor semplice e una sessione di formazione"},
-  "mobile":{"name":"App mobili","text":"App per clienti di fretta e per chi lavora con una mano sola libera. Poco segnale, telefoni vecchi e guanti da lavoro fanno parte del progetto.","get":"App pubblicate con il tuo account e un processo di rilascio già pronto"},
-  "design":{"name":"Design di prodotto","text":"Interfacce messe a punto con chi le userà. Disegniamo, proviamo e rifacciamo finché cambiare costa poco.","get":"Un prototipo testato e un design system nei tuoi colori"},
-  "ai":{"name":"IA e automazione","text":"Utile dove il lavoro si ripete e gli errori si notano subito: smistare richieste, leggere documenti, preparare risposte. Se basta una regola semplice, te lo diciamo.","get":"Un processo automatizzato in cui l'ultima parola resta a una persona"},
-  "commerce":{"name":"E-commerce e piattaforme","text":"Negozi, sistemi d'ordine e marketplace collegati a cassa, magazzino e contabilità. L'ordine si inserisce una volta sola, lo fa il cliente.","get":"Un negozio funzionante, collegato a pagamenti, magazzino e spedizioni"},
-  "cloud":{"name":"Cloud e integrazioni","text":"Colleghiamo i sistemi che già paghi e ospitiamo quelli nuovi dove i tuoi dati possono stare. I backup li verifichiamo ripristinandoli.","get":"Un'infrastruttura documentata, monitorata e un ripristino che hai visto funzionare"},
-  "consulting":{"name":"Consulenza tecnica","text":"Un secondo parere prima di firmare, comprare o rifare. Leggiamo codice, contratto e preventivo e ti diciamo che cosa faremmo con i nostri soldi.","get":"Una breve raccomandazione scritta, compresa l'opzione di non fare nulla"}}},
- "work":{"title":"Tre cose che vorremmo costruire","intro":"Sono idee nostre, non progetti di clienti. Mostrano come ragioniamo, in attesa di lavori pubblicati.","label":"Concept","plan":"Che cosa farebbe","items":{
-  "hut":{"name":"Un letto in montagna","sector":"Prenotazioni per rifugi alpini","text":"Molti gestori segnano ancora i letti della sera su una tavola di legno. L'idea conserva la tavola e la collega ai telefoni a valle.","plan":["Si prenota un letto, non una camera","Funziona senza segnale e si aggiorna dopo","Libera i letti quando qualcuno disdice"],"ui":"Letti liberi questa settimana","alt":"Una tavola di legno con fori per i letti, alcuni occupati da pioli blu"},
-  "parts":{"name":"Il pezzo giusto al primo colpo","sector":"Ricambi per costruttori di macchine","text":"I clienti conoscono di rado il codice, ma sanno indicare il pezzo. L'idea trasforma il disegno esploso nel negozio.","plan":["Clicca sul disegno e trovi il pezzo","Mostra solo ciò che va bene per quel numero di serie","Invia l'ordine all'ERP già in uso"],"ui":"Selezione dal disegno","rows":["Set di sfere","Anello esterno","Albero"],"alt":"Un cuscinetto smontato lungo l'asse, con sfere blu tra anelli d'acciaio"},
-  "bakery":{"name":"Le due di notte","sector":"Pianificazione per panifici","text":"Il turno di notte lavora con una lista stampata che era già sbagliata alla chiusura. L'idea la tiene aggiornata finché si chiude il forno.","plan":["Un ordine tardivo cambia l'infornata, non il foglio","Si legge da due metri","Impara da ciò che resta invenduto"],"ui":"Infornate di stanotte","rows":["Pane a lievitazione naturale","Panini","Pane di segale"],"alt":"Teglie d'acciaio con panini e pagnotte su un tavolo verde scuro, una teglia mezza vuota"}}},
- "approach":{"title":"Cinque passi, ognuno sostiene il successivo","intro":"Vedi il lavoro ogni settimana e puoi fermarti dopo ogni passo. Quello che è stato fatto fino a lì è tuo.","result":"Alla fine hai","steps":[
-  {"name":"Scoprire","text":"Guardiamo come si lavora oggi e quanto costa quando qualcosa va storto.","result":"Una descrizione condivisa del problema"},
-  {"name":"Definire","text":"Decidiamo insieme che cosa deve fare la prima versione e che cosa lascia fuori.","result":"Contenuti, prezzo e tempi per iscritto"},
-  {"name":"Progettare","text":"Provi un prototipo prima che si scriva il codice. Lo provano anche i tuoi utenti.","result":"Un prototipo testato"},
-  {"name":"Sviluppare","text":"Costruiamo a tappe brevi. Ogni modifica è testata e riletta da una seconda persona.","result":"Software funzionante, ogni settimana"},
-  {"name":"Far crescere","text":"Dopo il lancio misuriamo, ripariamo e ampliamo, finché ti è utile.","result":"Un partner che conosce il sistema"}]},
- "span":{"title":"Fatto in più luoghi, sostenuto come uno","text":"I bravi ingegneri non vivono tutti nella stessa città. Lavoriamo con un team internazionale e teniamo la conoscenza del mercato dove sei tu, in Svizzera e in Europa.","points":[
-  {"name":"Vicini al tuo mercato","text":"Requisiti, lingua e aspettative si chiariscono con persone che conoscono la regione."},
-  {"name":"Più mani quando servono","text":"Il team cresce con il progetto, senza che tu debba assumere per ogni competenza."},
-  {"name":"Una sola responsabilità","text":"Un contratto, un referente e uno standard, ovunque sia stato scritto il codice."}],"alt":"Quattro travi con finiture diverse si chiudono in un'unica lunga trave"},
- "about":{"title":"Preferiamo mostrarti l'incastro, non la vernice","paras":["SARWERK è un team di designer, sviluppatori e specialisti tecnici. Lavoriamo per aziende che devono contare sul proprio software per anni, non solo nella settimana del lancio.","Il nome viene dal lavoro stesso. In tedesco Werk è sia l'officina sia l'opera che ne esce. Ci sentiamo responsabili di entrambe."]},
- "contact":{"title":"Dicci che cosa deve reggere","intro":"Cinque domande, circa due minuti.","step":"Domanda {n} di {t}","q":{"build":"Che cosa vuoi costruire?","support":"Di che aiuto hai bisogno?","budget":"Qual è il budget previsto?","start":"Quando vorresti iniziare?","reach":"Come possiamo contattarti?"},"hint":{"build":"Bastano una o due frasi","support":"Puoi sceglierne più di una"},"support":["Un nuovo prodotto","Rifare qualcosa che esiste già","Più sviluppatori per il nostro team","Un parere prima di decidere","La cura di un sistema in uso"],"start":["Il prima possibile","Tra uno e tre mesi","Più avanti","Stiamo ancora valutando"],"budgetUnder":"Meno di {a}","budgetRange":"Da {a} a {b}","budgetOver":"Oltre {a}","budgetOpen":"Non lo sappiamo ancora","name":"Nome","email":"E-mail","company":"Azienda (facoltativo)","next":"Avanti","back":"Indietro","review":"Controlla","done":"Combacia. Ancora un passo","doneText":"La tua richiesta è pronta. Scegli come inviarla. Finora non è stato spedito nulla.","sendEmail":"Invia per e-mail","sendWhatsapp":"Invia su WhatsApp","copy":"Copia il testo","copied":"Copiato","restart":"Modifica le risposte","subject":"Richiesta di progetto","direct":"Oppure scrivici direttamente","errBuild":"Scrivi qualche parola sul progetto per continuare","errChoice":"Scegli una risposta per continuare","errName":"Inserisci il tuo nome","errEmail":"Inserisci un indirizzo e-mail come nome@azienda.com"},
- "footer":{"line":"Studio di ingegneria del software","imprint":"Note legali","privacy":"Privacy"},
- "suggest":{"text":"Questo sito è disponibile anche in italiano","yes":"Passa all'italiano","no":"Resta qui"},
- "imprint":{"title":"Note legali","responsible":"Responsabile di questo sito","contact":"Contatti","missing":"Nome e indirizzo postale seguiranno","liability":"Responsabilità","liabilityText":"Curiamo con attenzione i contenuti di questo sito. Non siamo responsabili dei contenuti dei siti esterni collegati."},
- "privacy":{"title":"Privacy","blocks":[{"name":"In breve","text":"Questo sito non usa cookie né servizi di analisi o pubblicità."},{"name":"Hosting","text":"Il sito è ospitato da Vercel Inc., USA. Quando apri una pagina, Vercel tratta dati tecnici come indirizzo IP, ora e tipo di browser per mostrare la pagina e proteggerla."},{"name":"La tua richiesta","text":"Le risposte del modulo restano nel tuo browser finché non le invii tu stesso per e-mail o WhatsApp. Poi le usiamo solo per risponderti. Se scegli WhatsApp, valgono anche le sue condizioni sulla privacy."},{"name":"Salvato nel tuo browser","text":"Se chiudi il suggerimento sulla lingua, il browser ricorda la scelta. Non ci viene trasmessa."},{"name":"I tuoi diritti","text":"Puoi chiedere quali dati abbiamo su di te e farli correggere o cancellare. Scrivi all'indirizzo nelle note legali."}]},
- "notFound":{"title":"Qui non c'è nessun incastro","text":"La pagina è stata spostata o non è mai esistita.","home":"Vai alla pagina iniziale"}
+ "meta": {
+  "title": "SARWERK, studio di ingegneria del software",
+  "description": "SARWERK progetta e sviluppa siti web, negozi online e software per piccole e medie imprese in Svizzera e in Europa. Siti da 790 €."
+ },
+ "nav": {
+  "expertise": "Competenze",
+  "work": "Progetti",
+  "approach": "Metodo",
+  "about": "Chi siamo",
+  "talk": "Richiedi un progetto",
+  "menu": "Menu",
+  "close": "Chiudi",
+  "region": "Regione e lingua",
+  "skip": "Vai al contenuto",
+  "home": "SARWERK, pagina iniziale",
+  "pricing": "Prezzi"
+ },
+ "hero": {
+  "line1": "Software",
+  "line2": "che regge",
+  "lead": "Siti web, negozi online e software per piccole e medie imprese in Svizzera e in Europa. Vedi una bozza prima di decidere.",
+  "primary": "Richiedi un progetto",
+  "secondary": "Vedi i prezzi",
+  "alt": "Due travi d'acciaio smaltato scorrono l'una verso l'altra e si bloccano in un incastro preciso",
+  "drag": "Separa l'incastro"
+ },
+ "expertise": {
+  "title": "Otto modi di unire un'azienda e il suo software",
+  "intro": "Ogni incastro sostiene un carico diverso. Scegline uno per vedere a cosa serve.",
+  "get": "Che cosa ricevi",
+  "items": {
+   "software": {
+    "name": "Software su misura",
+    "text": "Quando un foglio di calcolo è diventato il sistema più importante dell'azienda, serve qualcosa che regga davvero quel peso. Osserviamo come si lavora e costruiamo il software attorno.",
+    "get": "Un sistema in funzione, il codice sorgente e una documentazione leggibile da altri sviluppatori"
+   },
+   "web": {
+    "name": "Siti e applicazioni web",
+    "text": "Siti veloci e chiari, che il tuo team può aggiornare da solo. Ricerca, accessibilità e più lingue sono previste fin dal primo progetto.",
+    "get": "Un sito online, un editor semplice e una sessione di formazione"
+   },
+   "mobile": {
+    "name": "App mobili",
+    "text": "App per clienti di fretta e per chi lavora con una mano sola libera. Poco segnale, telefoni vecchi e guanti da lavoro fanno parte del progetto.",
+    "get": "App pubblicate con il tuo account e un processo di rilascio già pronto"
+   },
+   "design": {
+    "name": "Design di prodotto",
+    "text": "Interfacce messe a punto con chi le userà. Disegniamo, proviamo e rifacciamo finché cambiare costa poco.",
+    "get": "Un prototipo testato e un design system nei tuoi colori"
+   },
+   "ai": {
+    "name": "IA e automazione",
+    "text": "Utile dove il lavoro si ripete e gli errori si notano subito: smistare richieste, leggere documenti, preparare risposte. Se basta una regola semplice, te lo diciamo.",
+    "get": "Un processo automatizzato in cui l'ultima parola resta a una persona"
+   },
+   "commerce": {
+    "name": "E-commerce e piattaforme",
+    "text": "Negozi, sistemi d'ordine e marketplace collegati a cassa, magazzino e contabilità. L'ordine si inserisce una volta sola, lo fa il cliente.",
+    "get": "Un negozio funzionante, collegato a pagamenti, magazzino e spedizioni"
+   },
+   "cloud": {
+    "name": "Cloud e integrazioni",
+    "text": "Colleghiamo i sistemi che già paghi e ospitiamo quelli nuovi dove i tuoi dati possono stare. I backup li verifichiamo ripristinandoli.",
+    "get": "Un'infrastruttura documentata, monitorata e un ripristino che hai visto funzionare"
+   },
+   "consulting": {
+    "name": "Consulenza tecnica",
+    "text": "Un secondo parere prima di firmare, comprare o rifare. Leggiamo codice, contratto e preventivo e ti diciamo che cosa faremmo con i nostri soldi.",
+    "get": "Una breve raccomandazione scritta, compresa l'opzione di non fare nulla"
+   }
+  }
+ },
+ "work": {
+  "title": "Tre cose che vorremmo costruire",
+  "intro": "Sono idee nostre, non progetti di clienti. Mostrano come ragioniamo, in attesa di lavori pubblicati.",
+  "label": "Concept",
+  "plan": "Che cosa farebbe",
+  "items": {
+   "hut": {
+    "name": "Un letto in montagna",
+    "sector": "Prenotazioni per rifugi alpini",
+    "text": "Molti gestori segnano ancora i letti della sera su una tavola di legno. L'idea conserva la tavola e la collega ai telefoni a valle.",
+    "plan": [
+     "Si prenota un letto, non una camera",
+     "Funziona senza segnale e si aggiorna dopo",
+     "Libera i letti quando qualcuno disdice"
+    ],
+    "ui": "Letti liberi questa settimana",
+    "alt": "Una tavola di legno con fori per i letti, alcuni occupati da pioli blu"
+   },
+   "parts": {
+    "name": "Il pezzo giusto al primo colpo",
+    "sector": "Ricambi per costruttori di macchine",
+    "text": "I clienti conoscono di rado il codice, ma sanno indicare il pezzo. L'idea trasforma il disegno esploso nel negozio.",
+    "plan": [
+     "Clicca sul disegno e trovi il pezzo",
+     "Mostra solo ciò che va bene per quel numero di serie",
+     "Invia l'ordine all'ERP già in uso"
+    ],
+    "ui": "Selezione dal disegno",
+    "rows": [
+     "Set di sfere",
+     "Anello esterno",
+     "Albero"
+    ],
+    "alt": "Un cuscinetto smontato lungo l'asse, con sfere blu tra anelli d'acciaio"
+   },
+   "bakery": {
+    "name": "Le due di notte",
+    "sector": "Pianificazione per panifici",
+    "text": "Il turno di notte lavora con una lista stampata che era già sbagliata alla chiusura. L'idea la tiene aggiornata finché si chiude il forno.",
+    "plan": [
+     "Un ordine tardivo cambia l'infornata, non il foglio",
+     "Si legge da due metri",
+     "Impara da ciò che resta invenduto"
+    ],
+    "ui": "Infornate di stanotte",
+    "rows": [
+     "Pane a lievitazione naturale",
+     "Panini",
+     "Pane di segale"
+    ],
+    "alt": "Teglie d'acciaio con panini e pagnotte su un tavolo verde scuro, una teglia mezza vuota"
+   }
+  }
+ },
+ "pricing": {
+  "title": "Due pacchetti per il tuo sito",
+  "intro": "Il prezzo è fissato prima di iniziare. Per negozi online, app e software su misura prepariamo un preventivo.",
+  "once": "una tantum",
+  "month": "al mese",
+  "choose": "Richiedi questo pacchetto",
+  "bigger": "Hai in mente qualcosa di più grande?",
+  "biggerText": "Descrivilo in breve. Ricevi contenuto e prezzo per iscritto prima di iniziare.",
+  "items": {
+   "starter": {
+    "name": "Starter",
+    "text": "Una pagina che dice cosa fai e come contattarti.",
+    "list": [
+     "Sito di una pagina, progettato solo per la tua azienda",
+     "Richieste tramite modulo o WhatsApp",
+     "Profilo Google sistemato"
+    ]
+   },
+   "growth": {
+    "name": "Growth",
+    "text": "Per aziende con più servizi, appuntamenti o preventivi.",
+    "list": [
+     "Sito con più pagine",
+     "Servizi e prezzi presentati con chiarezza",
+     "Prenotazione o richiesta di preventivo",
+     "Profilo Google e basi per la ricerca"
+    ]
+   },
+   "care": {
+    "name": "Care",
+    "text": "Perché il sito resti curato dopo la messa online.",
+    "list": [
+     "Hosting",
+     "Piccole modifiche",
+     "Un controllo ogni mese"
+    ]
+   }
+  }
+ },
+ "approach": {
+  "title": "Cinque passi, ognuno sostiene il successivo",
+  "intro": "Vedi il lavoro ogni settimana e puoi fermarti dopo ogni passo. Quello che è stato fatto fino a lì è tuo.",
+  "result": "Alla fine hai",
+  "steps": [
+   {
+    "name": "Scoprire",
+    "text": "Guardiamo come si lavora oggi e quanto costa quando qualcosa va storto.",
+    "result": "Una descrizione condivisa del problema"
+   },
+   {
+    "name": "Definire",
+    "text": "Decidiamo insieme che cosa deve fare la prima versione e che cosa lascia fuori.",
+    "result": "Contenuti, prezzo e tempi per iscritto"
+   },
+   {
+    "name": "Progettare",
+    "text": "Provi un prototipo prima che si scriva il codice. Lo provano anche i tuoi utenti.",
+    "result": "Un prototipo testato"
+   },
+   {
+    "name": "Sviluppare",
+    "text": "Costruiamo a tappe brevi. Ogni modifica è testata e riletta da una seconda persona.",
+    "result": "Software funzionante, ogni settimana"
+   },
+   {
+    "name": "Far crescere",
+    "text": "Dopo il lancio misuriamo, ripariamo e ampliamo, finché ti è utile.",
+    "result": "Un partner che conosce il sistema"
+   }
+  ]
+ },
+ "span": {
+  "title": "Fatto in più luoghi, sostenuto come uno",
+  "text": "I bravi ingegneri non vivono tutti nella stessa città. Lavoriamo con un team internazionale e teniamo la conoscenza del mercato dove sei tu, in Svizzera e in Europa.",
+  "points": [
+   {
+    "name": "Vicini al tuo mercato",
+    "text": "Requisiti, lingua e aspettative si chiariscono con persone che conoscono la regione."
+   },
+   {
+    "name": "Più mani quando servono",
+    "text": "Il team cresce con il progetto, senza che tu debba assumere per ogni competenza."
+   },
+   {
+    "name": "Una sola responsabilità",
+    "text": "Un contratto, un referente e uno standard, ovunque sia stato scritto il codice."
+   }
+  ],
+  "alt": "Quattro travi con finiture diverse si chiudono in un'unica lunga trave"
+ },
+ "about": {
+  "title": "Preferiamo mostrarti l'incastro, non la vernice",
+  "paras": [
+   "SARWERK è un team di designer, sviluppatori e specialisti tecnici. Lavoriamo per aziende che devono contare sul proprio software per anni, non solo nella settimana del lancio.",
+   "Il nome viene dal lavoro stesso. In tedesco Werk è sia l'officina sia l'opera che ne esce. Ci sentiamo responsabili di entrambe."
+  ]
+ },
+ "contact": {
+  "title": "Dicci che cosa ti serve",
+  "intro": "Bastano tre risposte, il resto è facoltativo.",
+  "topic": "Di che cosa si tratta?",
+  "other": "Altro",
+  "name": "Nome",
+  "email": "E-mail",
+  "company": "Azienda (facoltativo)",
+  "website": "Sito attuale (facoltativo)",
+  "message": "Che cosa ti serve?",
+  "example": "Per esempio: un nuovo sito con prenotazione per la nostra officina",
+  "send": "Invia la richiesta",
+  "sending": "Invio in corso",
+  "sent": "Grazie, la tua richiesta è arrivata",
+  "sentText": "Risponderemo a {email}.",
+  "failed": "L'invio non è riuscito. Le tue risposte sono ancora qui. Inviale per e-mail o WhatsApp.",
+  "how": "La richiesta si apre già scritta nella tua app di posta o in WhatsApp. Lì devi solo toccare Invia.",
+  "opened": "Non si è aperto nulla? Copia il testo e scrivici direttamente. La richiesta parte solo quando la invii nell'app.",
+  "errMessage": "Scrivi in breve che cosa ti serve",
+  "errName": "Inserisci il tuo nome",
+  "errEmail": "Inserisci un indirizzo e-mail come nome@azienda.com",
+  "sendEmail": "Invia per e-mail",
+  "sendWhatsapp": "Invia su WhatsApp",
+  "copy": "Copia il testo",
+  "copied": "Copiato",
+  "subject": "Richiesta di progetto",
+  "direct": "Oppure scrivici direttamente"
+ },
+ "footer": {
+  "line": "Studio di ingegneria del software",
+  "imprint": "Note legali",
+  "privacy": "Privacy"
+ },
+ "suggest": {
+  "text": "Questo sito è disponibile anche in italiano",
+  "yes": "Passa all'italiano",
+  "no": "Resta qui"
+ },
+ "imprint": {
+  "title": "Note legali",
+  "responsible": "Responsabile di questo sito",
+  "contact": "Contatti",
+  "missing": "Nome e indirizzo postale seguiranno",
+  "liability": "Responsabilità",
+  "liabilityText": "Curiamo con attenzione i contenuti di questo sito. Non siamo responsabili dei contenuti dei siti esterni collegati."
+ },
+ "privacy": {
+  "title": "Privacy",
+  "blocks": [
+   {
+    "name": "In breve",
+    "text": "Questo sito non usa cookie né servizi di analisi o pubblicità."
+   },
+   {
+    "name": "Hosting",
+    "text": "Il sito è ospitato da Vercel Inc., USA. Quando apri una pagina, Vercel tratta dati tecnici come indirizzo IP, ora e tipo di browser per mostrare la pagina e proteggerla."
+   },
+   {
+    "name": "La tua richiesta",
+    "text": "Le risposte del modulo restano nel tuo browser finché non le invii tu stesso per e-mail o WhatsApp. Poi le usiamo solo per risponderti. Se scegli WhatsApp, valgono anche le sue condizioni sulla privacy."
+   },
+   {
+    "name": "Salvato nel tuo browser",
+    "text": "Se chiudi il suggerimento sulla lingua, il browser ricorda la scelta. Non ci viene trasmessa."
+   },
+   {
+    "name": "I tuoi diritti",
+    "text": "Puoi chiedere quali dati abbiamo su di te e farli correggere o cancellare. Scrivi all'indirizzo nelle note legali."
+   }
+  ],
+  "direct": "Le risposte del modulo passano dal server di questo sito e arrivano nella nostra casella di posta. Le usiamo solo per risponderti. Se scegli WhatsApp, valgono anche le sue condizioni sulla privacy."
+ },
+ "notFound": {
+  "title": "Qui non c'è nessun incastro",
+  "text": "La pagina è stata spostata o non è mai esistita.",
+  "home": "Vai alla pagina iniziale"
+ }
 }
