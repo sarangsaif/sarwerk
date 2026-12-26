@@ -31,7 +31,7 @@ export function LanguageHint({ locale, hints }: { locale: Locale; hints: Record<
   if (!to) return null;
   const remember = () => { try { localStorage.setItem(KEY, "1"); } catch { /* fine */ } };
   return (
-    <aside lang={localeInfo[to].lang} dir={localeInfo[to].dir} className="fixed bottom-4 z-40 flex flex-wrap items-center gap-x-5 gap-y-2 bg-paper p-4 shadow-[0_16px_40px_rgb(19_26_20/0.28)] max-md:inset-x-4 md:right-4">
+    <aside lang={localeInfo[to].lang} dir={localeInfo[to].dir} className="z-40 flex flex-wrap items-center gap-x-5 gap-y-1 bg-paper max-md:px-5 max-md:py-2 md:fixed md:bottom-4 md:right-4 md:p-4 md:shadow-[0_16px_40px_rgb(19_26_20/0.28)]">
       <p>{hints[to].text}</p>
       <div className="flex gap-2">
         <a href={`/${to}/`} onClick={remember} className="btn !min-h-11 !px-4 !py-2">{hints[to].yes}</a>

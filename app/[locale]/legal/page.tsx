@@ -14,7 +14,7 @@ export default async function Legal({ params }: Props) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   const t = getMessages(locale).imprint;
-  const missing = <mark className="bg-blue px-2 py-0.5 text-paper">{t.missing}</mark>;
+  const missing = <span className="text-soft">{t.missing}</span>;
   return (
     <div className="wrap band min-h-[70svh] bg-paper">
       <h1 className="t-xl">{t.title}</h1>

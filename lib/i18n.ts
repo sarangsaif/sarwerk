@@ -7,7 +7,7 @@ import es from "@/messages/es.json";
 import ur from "@/messages/ur.json";
 import type { Metadata } from "next";
 import { type Locale, localeInfo, locales } from "./locales";
-import { site } from "./site";
+import { prices, site } from "./site";
 
 export * from "./locales";
 
@@ -23,20 +23,20 @@ export function alternates(locale: Locale, path = ""): Metadata["alternates"] {
   const languages: Record<string, string> = Object.fromEntries(
     locales.map((l) => [localeInfo[l].lang, `${site.url}/${l}/${path}`]),
   );
+  languages["de-AT"] = languages["de-DE"];
   languages["x-default"] = `${site.url}/en/${path}`;
   return { canonical: `${site.url}/${locale}/${path}`, languages };
 }
 
-/** Budget answers, formatted on the server so every browser shows the same text. */
-export function budgetOptions(locale: Locale): string[] {
+/** Package prices in the currency of the page, formatted on the server so every browser shows the same text. */
+export function packagePrices(locale: Locale) {
   const { currency, number, dir } = localeInfo[locale];
-  const c = messages[locale].contact;
   const money = (n: number) => {
-    const s = new Intl.NumberFormat(number, { style: "currency", currency, maximumFractionDigits: 0 }).format(n);
+    const s = new Intl.NumberFormat(number, { style: "currency", currency, maximumFractionDigits: 0, useGrouping: "always" }).format(n);
     return dir === "rtl" ? `\u2066${s}\u2069` : s;
   };
-  const range = (a: number, b: number) => c.budgetRange.replace("{a}", money(a)).replace("{b}", money(b));
-  return [c.budgetUnder.replace("{a}", money(5000)), range(5000, 15000), range(15000, 50000), c.budgetOver.replace("{a}", money(50000)), c.budgetOpen];
+  const p = prices[currency];
+  return { starter: money(p.starter), growth: money(p.growth), care: money(p.care) };
 }
 
 /** Monday to Sunday, short, in the page language. */

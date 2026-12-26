@@ -16,9 +16,22 @@ npm run build
 | Email, phone, owner and address for the legal notice | `lib/site.ts` |
 | Languages, currency, hreflang | `lib/locales.ts`, `lib/i18n.ts` |
 | Colours, type scale, motion | `app/globals.css` |
+| Package prices | `lib/site.ts` |
 | Page sections | `components/` |
 | Rendered pictures | `public/render/` |
 | Blender scripts that made the pictures | `design/` |
+
+## Contact form
+
+The form sends by itself when these are set in Vercel (Settings, Environment Variables), followed by a new deployment:
+
+| Name | Value |
+| --- | --- |
+| `SMTP_USER` | the mailbox, `hello@sarwerk.ch` |
+| `SMTP_PASS` | its password |
+| `SMTP_HOST`, `SMTP_PORT` | only if the mailbox is not at GoDaddy (default `smtpout.secureserver.net`, `465`) |
+
+Without them it opens the visitor's email app or WhatsApp with the text filled in. The privacy page changes its wording to match.
 
 ## Still open
 
