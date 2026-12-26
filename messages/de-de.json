@@ -1,0 +1,286 @@
+{
+ "meta": {
+  "title": "SARWERK, Studio für Softwareentwicklung",
+  "description": "SARWERK entwirft und entwickelt Webplattformen, Apps und Unternehmenssoftware für Firmen in Deutschland, Österreich und der Schweiz."
+ },
+ "nav": {
+  "expertise": "Leistungen",
+  "work": "Projekte",
+  "approach": "Arbeitsweise",
+  "about": "Über uns",
+  "talk": "Projekt besprechen",
+  "menu": "Menü",
+  "close": "Schließen",
+  "region": "Region und Sprache",
+  "skip": "Zum Inhalt springen",
+  "home": "SARWERK, Startseite"
+ },
+ "hero": {
+  "line1": "Software,",
+  "line2": "die hält",
+  "lead": "Wir gestalten und entwickeln digitale Produkte für Unternehmen in Deutschland, Österreich und der Schweiz. Gebaut in mehr als einem Land, geliefert aus einem Guss.",
+  "primary": "Projekt besprechen",
+  "secondary": "Leistungen ansehen",
+  "alt": "Zwei lackierte Stahlträger gleiten ineinander und rasten in einer präzisen Verbindung ein",
+  "drag": "Verbindung auseinanderziehen"
+ },
+ "expertise": {
+  "title": "Acht Verbindungen zwischen Unternehmen und Software",
+  "intro": "Jede Verbindung trägt eine andere Last. Wählen Sie eine aus und sehen Sie, was sie leistet.",
+  "get": "Das erhalten Sie",
+  "items": {
+   "software": {
+    "name": "Individuelle Software",
+    "text": "Wenn eine Excel-Tabelle zum wichtigsten System im Unternehmen geworden ist, braucht es etwas, das diese Last wirklich trägt. Wir sehen uns an, wie bei Ihnen gearbeitet wird, und bauen die Software darum herum.",
+    "get": "Ein laufendes System, den Quellcode und eine Dokumentation, die auch andere Entwickler verstehen"
+   },
+   "web": {
+    "name": "Websites und Webanwendungen",
+    "text": "Seiten, die schnell laden, klar zu lesen sind und die Ihr Team selbst pflegen kann. Suchmaschinen, Barrierefreiheit und Mehrsprachigkeit sind von Anfang an eingeplant.",
+    "get": "Eine Website, die online ist, einen einfachen Editor und eine Einführung für Ihr Team"
+   },
+   "mobile": {
+    "name": "Mobile Apps",
+    "text": "Apps für Kunden in Eile und für Beschäftigte, die nur eine Hand frei haben. Funklöcher, alte Smartphones und Arbeitshandschuhe sind bei uns Teil der Planung.",
+    "get": "Apps in den Stores unter Ihrem eigenen Konto, inklusive eingerichtetem Release-Ablauf"
+   },
+   "design": {
+    "name": "UX und Produktdesign",
+    "text": "Oberflächen, die wir mit den Menschen erarbeiten, die sie später benutzen. Wir zeichnen, testen und verwerfen, solange Änderungen noch wenig kosten.",
+    "get": "Einen getesteten Prototyp und ein Designsystem in Ihren Farben"
+   },
+   "ai": {
+    "name": "KI und Automatisierung",
+    "text": "Sinnvoll, wo sich Arbeit wiederholt und Fehler schnell auffallen: Anfragen sortieren, Dokumente auslesen, Antworten vorbereiten. Reicht eine einfache Regel, sagen wir Ihnen das.",
+    "get": "Einen automatisierten Ablauf, bei dem am Ende ein Mensch entscheidet"
+   },
+   "commerce": {
+    "name": "E-Commerce und Plattformen",
+    "text": "Shops, Bestellsysteme und Marktplätze, die mit Kasse, Lager und Buchhaltung verbunden sind. Eine Bestellung wird einmal erfasst, vom Kunden selbst, und danach nie wieder abgetippt.",
+    "get": "Einen funktionierenden Shop mit Anbindung an Zahlung, Lager und Versand"
+   },
+   "cloud": {
+    "name": "Cloud und Schnittstellen",
+    "text": "Wir verbinden die Systeme, für die Sie bereits bezahlen, und betreiben neue dort, wo Ihre Daten liegen dürfen. Backups prüfen wir, indem wir sie zurückspielen.",
+    "get": "Dokumentierte Infrastruktur, Überwachung und eine Wiederherstellung, die Sie selbst gesehen haben"
+   },
+   "consulting": {
+    "name": "Technische Beratung",
+    "text": "Eine zweite Meinung, bevor Sie unterschreiben, kaufen oder neu bauen. Wir lesen Code, Vertrag und Angebot und sagen Ihnen, was wir mit unserem eigenen Geld tun würden.",
+    "get": "Eine kurze schriftliche Empfehlung, auch mit der Möglichkeit, nichts zu tun"
+   }
+  }
+ },
+ "work": {
+  "title": "Drei Dinge, die wir gern bauen würden",
+  "intro": "Das sind eigene Konzepte, keine Kundenprojekte. Sie zeigen, wie wir denken, bis wir veröffentlichte Arbeiten zeigen können.",
+  "label": "Konzept",
+  "plan": "Was es leisten würde",
+  "items": {
+   "hut": {
+    "name": "Ein Bett am Berg",
+    "sector": "Reservierung für Berghütten",
+    "text": "Viele Hüttenwirte führen die Schlafplätze für die Nacht noch auf einem Holzbrett. Das Konzept behält das Brett und verbindet es mit den Smartphones im Tal.",
+    "plan": [
+     "Einen Schlafplatz reservieren statt ein Zimmer",
+     "Funktioniert ohne Empfang und gleicht später ab",
+     "Gibt Betten frei, wenn jemand absagt"
+    ],
+    "ui": "Freie Plätze diese Woche",
+    "alt": "Ein Holzbrett mit Löchern für Betten, einige davon mit blauen Zapfen besetzt"
+   },
+   "parts": {
+    "name": "Das richtige Teil, beim ersten Mal",
+    "sector": "Ersatzteile für den Maschinenbau",
+    "text": "Kaum jemand kennt die Teilenummer, aber alle können auf das Teil zeigen. Das Konzept macht aus der Explosionszeichnung den Shop.",
+    "plan": [
+     "Teil in der Zeichnung anklicken",
+     "Zeigt nur, was zur Seriennummer passt",
+     "Übergibt die Bestellung an das bestehende ERP"
+    ],
+    "ui": "In der Zeichnung gewählt",
+    "rows": [
+     "Kugelsatz",
+     "Außenring",
+     "Welle"
+    ],
+    "alt": "Ein Wellenlager, entlang der Achse auseinandergezogen, mit blauen Kugeln zwischen Stahlringen"
+   },
+   "bakery": {
+    "name": "Zwei Uhr morgens",
+    "sector": "Produktionsplanung für Bäckereien",
+    "text": "Die Nachtschicht backt nach einer gedruckten Liste, die schon bei Ladenschluss nicht mehr stimmte. Das Konzept hält sie aktuell, bis die Ofentür zu ist.",
+    "plan": [
+     "Späte Bestellungen ändern die Menge, nicht das Papier",
+     "Aus zwei Metern Abstand lesbar",
+     "Lernt aus dem, was übrig bleibt"
+    ],
+    "ui": "Heute Nacht im Ofen",
+    "rows": [
+     "Sauerteigbrot",
+     "Brötchen",
+     "Roggenbrot"
+    ],
+    "alt": "Stahlbleche mit Brötchen und Broten auf einem dunkelgrünen Tisch, ein Blech halb leer"
+   }
+  }
+ },
+ "approach": {
+  "title": "Fünf Schritte, jeder trägt den nächsten",
+  "intro": "Sie sehen jede Woche, was entstanden ist, und können nach jedem Schritt aussteigen. Was bis dahin gebaut wurde, gehört Ihnen.",
+  "result": "Danach haben Sie",
+  "steps": [
+   {
+    "name": "Verstehen",
+    "text": "Wir sehen zu, wie heute gearbeitet wird, und fragen, was es kostet, wenn etwas schiefgeht.",
+    "result": "Eine gemeinsame Beschreibung des Problems"
+   },
+   {
+    "name": "Festlegen",
+    "text": "Wir entscheiden gemeinsam, was die erste Version können muss und was sie weglässt.",
+    "result": "Umfang, Preis und Termine, schriftlich"
+   },
+   {
+    "name": "Gestalten",
+    "text": "Sie klicken sich durch einen Prototyp, bevor Code entsteht. Ihre Nutzer auch.",
+    "result": "Einen getesteten Prototyp"
+   },
+   {
+    "name": "Entwickeln",
+    "text": "Wir bauen in kurzen Etappen. Jede Änderung wird getestet und von einer zweiten Person geprüft.",
+    "result": "Jede Woche lauffähige Software"
+   },
+   {
+    "name": "Weiterbauen",
+    "text": "Nach dem Start messen, reparieren und erweitern wir, solange es Ihnen etwas bringt.",
+    "result": "Einen Partner, der das System kennt"
+   }
+  ]
+ },
+ "span": {
+  "title": "An mehreren Orten gebaut, als Ganzes getragen",
+  "text": "Gute Entwickler wohnen nicht alle in derselben Stadt. Wir arbeiten mit einem internationalen Team und behalten das Verständnis für den Markt dort, wo Sie sind: in Deutschland, Österreich und der Schweiz.",
+  "points": [
+   {
+    "name": "Nah an Ihrem Markt",
+    "text": "Anforderungen, Sprache und Erwartungen klären Sie mit Menschen, die die Region kennen."
+   },
+   {
+    "name": "Mehr Hände, wenn nötig",
+    "text": "Das Team wächst mit dem Projekt, ohne dass Sie für jede Fähigkeit jemanden einstellen."
+   },
+   {
+    "name": "Eine Verantwortung",
+    "text": "Ein Vertrag, ein Ansprechpartner und ein Standard, egal wo der Code entstanden ist."
+   }
+  ],
+  "alt": "Vier Träger mit verschiedenen Oberflächen schließen sich zu einem einzigen langen Träger"
+ },
+ "about": {
+  "title": "Wir zeigen lieber die Verbindung als den Lack",
+  "paras": [
+   "SARWERK ist ein Team aus Gestaltung, Entwicklung und Technik. Wir arbeiten für Unternehmen, die sich jahrelang auf ihre Software verlassen müssen, nicht nur in der Woche nach dem Launch.",
+   "Der Name kommt von der Arbeit selbst. Ein Werk ist der Ort, an dem etwas entsteht, und das, was ihn verlässt. Für beides fühlen wir uns verantwortlich."
+  ]
+ },
+ "contact": {
+  "title": "Sagen Sie uns, was es tragen muss",
+  "intro": "Fünf Fragen, etwa zwei Minuten.",
+  "step": "Frage {n} von {t}",
+  "q": {
+   "build": "Was möchten Sie bauen?",
+   "support": "Welche Unterstützung brauchen Sie?",
+   "budget": "Mit welchem Budget rechnen Sie?",
+   "start": "Wann möchten Sie starten?",
+   "reach": "Wie erreichen wir Sie?"
+  },
+  "hint": {
+   "build": "Ein bis zwei Sätze genügen",
+   "support": "Mehrere Antworten möglich"
+  },
+  "support": [
+   "Ein neues Produkt",
+   "Etwas Bestehendes neu bauen",
+   "Mehr Entwickler für unser Team",
+   "Beratung vor der Entscheidung",
+   "Betreuung eines laufenden Systems"
+  ],
+  "start": [
+   "So bald wie möglich",
+   "In ein bis drei Monaten",
+   "Später",
+   "Wir sondieren noch"
+  ],
+  "budgetUnder": "Unter {a}",
+  "budgetRange": "{a} bis {b}",
+  "budgetOver": "Über {a}",
+  "budgetOpen": "Wissen wir noch nicht",
+  "name": "Name",
+  "email": "E-Mail",
+  "company": "Unternehmen (optional)",
+  "next": "Weiter",
+  "back": "Zurück",
+  "review": "Prüfen",
+  "done": "Passt. Noch ein Schritt",
+  "doneText": "Ihre Anfrage ist bereit. Wählen Sie, wie Sie sie senden möchten. Bis jetzt wurde nichts verschickt.",
+  "sendEmail": "Per E-Mail senden",
+  "sendWhatsapp": "Per WhatsApp senden",
+  "copy": "Text kopieren",
+  "copied": "Kopiert",
+  "restart": "Antworten ändern",
+  "subject": "Projektanfrage",
+  "direct": "Oder schreiben Sie uns direkt",
+  "errBuild": "Schreiben Sie kurz etwas zum Projekt, um weiterzugehen",
+  "errChoice": "Wählen Sie eine Antwort, um weiterzugehen",
+  "errName": "Geben Sie Ihren Namen ein",
+  "errEmail": "Geben Sie eine E-Mail-Adresse ein, zum Beispiel name@firma.de"
+ },
+ "footer": {
+  "line": "Studio für Softwareentwicklung",
+  "imprint": "Impressum",
+  "privacy": "Datenschutz"
+ },
+ "suggest": {
+  "text": "Diese Seite gibt es auch für Deutschland",
+  "yes": "Zur deutschen Seite",
+  "no": "Hier bleiben"
+ },
+ "imprint": {
+  "title": "Impressum",
+  "responsible": "Verantwortlich für diese Website",
+  "contact": "Kontakt",
+  "missing": "Name und Postanschrift folgen",
+  "liability": "Haftung",
+  "liabilityText": "Wir erstellen die Inhalte dieser Seite mit Sorgfalt. Für die Inhalte verlinkter externer Seiten sind wir nicht verantwortlich."
+ },
+ "privacy": {
+  "title": "Datenschutz",
+  "blocks": [
+   {
+    "name": "Kurz gesagt",
+    "text": "Diese Website setzt keine Cookies und verwendet keine Analyse- oder Werbedienste."
+   },
+   {
+    "name": "Hosting",
+    "text": "Die Website wird bei Vercel Inc., USA, betrieben. Beim Aufruf einer Seite verarbeitet Vercel technische Daten wie IP-Adresse, Zeitpunkt und Browsertyp, um die Seite auszuliefern und zu schützen."
+   },
+   {
+    "name": "Ihre Anfrage",
+    "text": "Die Antworten im Anfrageformular bleiben in Ihrem Browser, bis Sie sie selbst per E-Mail oder WhatsApp senden. Danach verwenden wir sie nur, um Ihnen zu antworten. Wählen Sie WhatsApp, gelten zusätzlich dessen Datenschutzbestimmungen."
+   },
+   {
+    "name": "In Ihrem Browser gespeichert",
+    "text": "Wenn Sie den Sprachhinweis schließen, merkt sich Ihr Browser diese Auswahl. Sie wird nicht an uns übermittelt."
+   },
+   {
+    "name": "Ihre Rechte",
+    "text": "Sie können Auskunft über Ihre Daten verlangen und sie berichtigen oder löschen lassen. Schreiben Sie dafür an die Adresse im Impressum."
+   }
+  ]
+ },
+ "notFound": {
+  "title": "Hier ist nichts verbunden",
+  "text": "Die Seite wurde verschoben oder hat nie existiert.",
+  "home": "Zur Startseite"
+ }
+}
